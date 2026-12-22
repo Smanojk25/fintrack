@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>FinTrack - Smart Money Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div id="authView" class="auth-view">
+    <section class="auth-card">
+      <div class="brand-mark"><span class="rupee-emblem">₹</span></div>
+      <p class="eyebrow">SMART MONEY MANAGER</p>
+      <h1>Welcome to FinTrack</h1>
+      <p class="muted">Take control of your income, spending and savings.</p>
+      <form id="authForm">
+        <label id="nameField" class="hidden">Full name<input id="name" type="text" autocomplete="name"></label>
+        <label>Email address<input id="email" type="email" autocomplete="email" required></label>
+        <label>Password<input id="password" type="password" autocomplete="current-password" required></label>
+        <button class="primary" type="submit" id="authSubmit">Sign in</button>
+      </form>
+      <button class="text-button" id="toggleAuth">New to FinTrack? Create an account</button>
+      <p id="authError" class="error hidden"></p>
+    </section>
+  </div>
+
+  <div id="appView" class="app hidden">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark small"><span class="rupee-emblem">₹</span></div><span>FinTrack<small>SMART MONEY MANAGER</small></span></div>
+      <nav id="sidebarNav"></nav>
+      <div class="sidebar-footer">
+        <button id="themeToggle" class="nav-item">◐ <span>Dark mode</span></button>
+        <button id="logoutBtn" class="nav-item">↪ <span>Sign out</span></button>
+      </div>
+    </aside>
+    <main>
+      <header class="topbar">
+        <button id="menuBtn" class="icon-button">☰</button>
+        <div><p class="eyebrow" id="sectionEyebrow">WORKSPACE</p><h2 id="pageTitle">Dashboard</h2></div>
+        <div class="top-actions">
+          <select id="monthPicker" aria-label="Selected month"></select>
+          <select id="yearPicker" aria-label="Selected year"></select>
+          <button id="exportBtn" class="primary compact">+ Add transaction</button>
+        </div>
+      </header>
+      <div id="content" class="content"></div>
+    </main>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
