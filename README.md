@@ -4,6 +4,10 @@ FinTrack is a Flask and SQLite personal finance dashboard with authentication,
 persistent financial records, budget planning, expense tracking, savings
 history, goals, recommendations and CSV exports.
 
+## Live app
+
+https://smanojk25.pythonanywhere.com/
+
 ## Local setup
 
 ```powershell
